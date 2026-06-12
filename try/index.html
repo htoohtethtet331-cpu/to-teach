@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+.deck {
+  position: relative;
+  width: 180px;
+  height: 280px;
+
+  margin: 100px auto; 
+  cursor: pointer;
+}
+
+
+.card {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #1a1b26; 
+  color: #fff;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+
+
+.deck:hover .c1 {
+  transform: translateX(-140px) translateY(30px) rotate(-25deg);
+}
+
+.deck:hover .c2 {
+  transform: translateX(-70px) translateY(10px) rotate(-12deg);
+}
+
+.deck:hover .c3 {
+  transform: translateY(-15px) scale(1.05); 
+}
+
+.deck:hover .c4 {
+  transform: translateX(70px) translateY(10px) rotate(12deg);
+}
+
+.deck:hover .c5 {
+  transform: translateX(140px) translateY(30px) rotate(25deg);
+}
+
+
+.card:hover {
+  /* transform: translateY(-40px) scale(1.1) !important;   */
+  z-index: 10 !important;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+</style>
+<body>
+    <div class="deck">
+  <div class="card c1" style="z-index: 1;">Project A</div>
+  <div class="card c2" style="z-index: 2;">Project B</div>
+  <div class="card c3" style="z-index: 3;">Project C</div>
+  <div class="card c4" style="z-index: 2;">Project D</div>
+  <div class="card c5" style="z-index: 1;">Project E</div>
+</div>
+</body>
+</html>

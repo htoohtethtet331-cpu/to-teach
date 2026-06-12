@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Louis Web-community</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            border: 0;
+            color: antiquewhite;
+        }
+
+        header{
+            padding: 10px;
+            width: 100%;
+            height: 70px;
+            background: linear-gradient( 90deg,rgb(28, 28, 106),rgb(41, 44, 146));
+            position: fixed;
+            z-index: 99999;
+            display: flex ;
+            justify-content: space-between;
+
+
+        }
+        
+        .logo{
+            display: flex;
+
+            position: relative;
+            top: 10px;
+
+            width: 60%;
+            height: 100%;
+
+
+
+
+        }
+        #terminal{
+            margin: 0 10px;
+            font-size:  1.5rem;
+        }
+        .logo p {
+            font-size: 1.4rem;
+            font-family: 'Fredoka', sans-serif;
+font-weight: 500; /* Adjust weight to match the exact thickness */
+        }
+
+nav{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    text-decoration: none;
+    font-size: 1.1rem;
+
+}
+.hero{
+    height: 100vh;
+    background: linear-gradient(135deg ,rgb(40, 7, 169),rgb(40, 7, 169) , violet);
+    width: 100vw;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 90%;
+
+    position: relative;
+    top: 70px;
+}
+.l-con{
+    display: inline-block;
+
+    width: 50%;
+    height: 100%;
+}
+.r-con{
+    display: inline-block;
+
+
+    width: 50%;
+    height: 100%;
+
+
+}
+.date{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 200px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 5px;
+    height: 30px;
+
+}
+.title{
+     font-family: 'Fredoka', sans-serif;
+
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    font-size: 2rem;
+    width: 35%;
+}
+.desc{
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    width: 40%;
+    font-size: 1rem;
+
+}
+.b-gp{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+
+
+}
+
+button{
+    color: #000;
+
+}
+.Join,.Explore{
+    padding: 10px 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-radius: 5px;
+}
+.Join{
+    color: rgb(110, 20, 188);
+    background: lightcyan;
+    margin: 0 5px;
+    border: 1px dotted violet;
+
+}
+.Explore{
+     color: rgb(230, 230, 248);
+    background: rgb(18, 19, 19);
+    margin: 0 1px;
+    border: 1px dotted violet;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+                <i id="terminal" class="fa-solid fa-terminal"></i>
+                <p>Louis Web Devs</p>
+        </div>
+        <nav>
+            <a class="home" href="">Home</a>
+            <a href="">Forum</a>
+            <a href="">Resource</a>
+            
+        </nav>
+    </header>
+
+  <section class="hero">
+    <div class="container">
+        <div class="l-con">
+            <div class="date">
+                ESTABLISHED 2024
+            </div>
+            <div class="title">
+                Engineering the Future of Web Together.
+            </div>
+            <div class="desc">
+                <p>Louis Web Developers is a high-octane community of software architects, creative coders, and digital visionaries focused on pushing the boundaries of web technology.</p>
+            </div>
+            
+            <div class="b-gp">
+                 <button class="Join">
+                Join the Community
+                </button>
+                <button class="Explore">
+                Explore Projects
+                </button>
+            </div>
+        </div>
+
+        <!-- right -->
+        <div class="r-con">
+            <div class="hero-img">
+                <img src="" alt="">
+            </div>
+
+        </div>
+
+    </div>
+  </section>
+</body>
+</html>
